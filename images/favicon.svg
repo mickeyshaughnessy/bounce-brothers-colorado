@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bounce Brothers Colorado">
+  <rect width="64" height="64" rx="14" fill="#163528"/>
+  <path d="M8 42 L18 24 L32 38 L46 20 L56 42" fill="none" stroke="#E0B422" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="32" cy="40" r="15" fill="#8FCB2A"/>
+  <circle cx="27" cy="37" r="2.6" fill="#163528"/>
+  <circle cx="37" cy="37" r="2.6" fill="#163528"/>
+  <path d="M24 46 Q32 52 40 46" fill="none" stroke="#163528" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

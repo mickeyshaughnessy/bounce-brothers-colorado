@@ -1,0 +1,7 @@
+{
+  "name": "bounce-brothers-colorado",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

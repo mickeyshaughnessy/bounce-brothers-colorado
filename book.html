@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Date | Bounce House Rental Lakewood, Arvada, Wheat Ridge &amp; Denver</title>
+  <meta name="description" content="Request a full-day crocodile bounce house rental for $125. Bounce Brothers Colorado serves Lakewood, Arvada, Wheat Ridge, and most of Denver.">
+  <meta name="theme-color" content="#163528">
+  <link rel="canonical" href="/book.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bounce Brothers Colorado">
+  <meta property="og:title" content="Request a bounce house date · Bounce Brothers Colorado">
+  <meta property="og:description" content="Request the crocodile bounce house for a full day — $125. Lakewood, Arvada, Wheat Ridge, and most of Denver.">
+  <meta property="og:image" content="/images/crocodile-bounce-house.png">
+  <meta property="og:image" content="/images/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/images/crocodile-bounce-house.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo-link" href="index.html">
+        <img src="images/logo.png" width="1536" height="1024" alt="Bounce Brothers Colorado">
+        <span class="logo-word">
+          <strong>Bounce Brothers</strong>
+          <span>Colorado</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="terms.html">Terms</a>
+        <a class="btn btn-lime" href="book.html" aria-current="page">Request a date</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-intro">
+      <p class="kicker">Booking request</p>
+      <h1>Request a date</h1>
+      <p>Full day, $125, crocodile bounce house. Pick one day and the party address. We’ll confirm shortly — a request isn’t a booking until we say yes.</p>
+    </div>
+
+    <div class="wrap">
+      <div class="form-card" id="book-card">
+        <div id="success-panel" class="success-panel" hidden>
+          <div class="stamp" aria-hidden="true">✓</div>
+          <h2>We got your request. We’ll confirm shortly.</h2>
+          <p>If the day is open and the backyard works, you’re on the calendar.</p>
+          <p><a class="btn btn-lime" href="index.html">Back to home</a></p>
+        </div>
+
+        <form id="book-form" novalidate>
+          <div class="form-grid two">
+            <div class="field full">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="200">
+              <p class="field-error" data-for="name">Please add your name.</p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="40" inputmode="tel">
+              <p class="field-error" data-for="phone">Please add a phone number.</p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+              <p class="field-error" data-for="email">Please add a valid email.</p>
+            </div>
+
+            <div class="field">
+              <label for="partyDate">Party date <span class="hint">(one full day)</span></label>
+              <input id="partyDate" name="partyDate" type="date" required>
+              <p class="field-error" data-for="partyDate">Please pick a party date.</p>
+            </div>
+
+            <div class="field">
+              <label for="eventType">Event type</label>
+              <select id="eventType" name="eventType" required>
+                <option value="">Select…</option>
+                <option value="birthday">Birthday</option>
+                <option value="family-gathering">Family gathering</option>
+                <option value="other">Other</option>
+              </select>
+              <p class="field-error" data-for="eventType">Please choose an event type.</p>
+            </div>
+
+            <div class="field full">
+              <label for="street">Party street address</label>
+              <input id="street" name="street" type="text" autocomplete="street-address" required maxlength="300">
+              <p class="field-error" data-for="street">Please add the street address.</p>
+            </div>
+
+            <div class="field">
+              <label for="city">City</label>
+              <select id="city" name="city" required>
+                <option value="">Select…</option>
+                <option value="Lakewood">Lakewood</option>
+                <option value="Arvada">Arvada</option>
+                <option value="Wheat Ridge">Wheat Ridge</option>
+                <option value="Denver">Denver</option>
+                <option value="Other">Other</option>
+              </select>
+              <p class="field-error" data-for="city">Please choose a city.</p>
+            </div>
+
+            <div class="field">
+              <label for="zip">ZIP</label>
+              <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required maxlength="10" pattern="[0-9]{5}(-[0-9]{4})?">
+              <p class="field-error" data-for="zip">Please add a 5-digit ZIP.</p>
+            </div>
+
+            <div class="field full">
+              <label for="notes">Notes <span class="hint">(optional — backyard vs. park, timing, anything we should know)</span></label>
+              <textarea id="notes" name="notes" maxlength="2000"></textarea>
+            </div>
+
+            <div class="full">
+              <div id="park-warning" class="warn" role="status">
+                <strong>We may not be able to fulfill this request.</strong>
+                We set up in backyards first. Wheat Ridge city parks prohibit inflatables.
+                Parks in Arvada, Denver, and Lakewood often need a permit and a certificate of insurance — we don’t promise park setups.
+                If the city is outside Lakewood, Arvada, Wheat Ridge, or Denver, we may be outside our service area.
+              </div>
+            </div>
+
+            <div class="full">
+              <button class="btn btn-lime btn-wide" type="submit">Send request</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Bounce Brothers Colorado</strong>
+        <p>Lakewood, Arvada, Wheat Ridge, and most of Denver. $125 full day.</p>
+      </div>
+      <div>
+        <strong>Also</strong>
+        <p><a href="index.html">Home</a><br><a href="terms.html">Rental terms</a></p>
+      </div>
+      <div>
+        <strong>Parks</strong>
+        <p>Backyards first. Wheat Ridge parks prohibit inflatables.</p>
+      </div>
+    </div>
+    <div class="wrap tiny">© <span data-year></span> Bounce Brothers Colorado.</div>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/book.js" defer></script>
+</body>
+</html>
